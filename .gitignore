@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+.chroma_db/
+chroma_db/
+data/runtime_config.json
+*chroma_db*
+.DS_Store
+*.log
